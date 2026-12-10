@@ -1,7 +1,7 @@
 class LilbeeRocm < Formula
   desc "Whole local AI stack in one executable: models, search, crawler (AMD ROCm)"
   homepage "https://github.com/tobocop2/lilbee"
-  version "0.6.90b693"
+  version "0.6.90b694"
   license "MIT"
 
   conflicts_with "tobocop2/lilbee/lilbee", because: "both install the lilbee binary"
@@ -12,7 +12,7 @@ class LilbeeRocm < Formula
   on_linux do
     on_intel do
       url "https://github.com/tobocop2/lilbee/releases/download/v#{version}/lilbee-linux-x86_64-rocm"
-      sha256 "022ba4c7aba678fa3b94a656c8b0f00bff1c8e45a992a980a0d6fb30245548b4"
+      sha256 "8e5ebeef51ed9fc21b998642d7698c3f5551c87d6d1f503a037e62c2a544cfc1"
     end
   end
 
