@@ -1,17 +1,18 @@
 class LilbeeCompat < Formula
-  desc "Run local AI models, search your files and code, and crawl the web (pre-Haswell CPU build)"
+  desc "Whole local AI stack in one executable: models, search, crawler (pre-Haswell)"
   homepage "https://github.com/tobocop2/lilbee"
-  version "0.6.90b693"
+  version "0.6.90b694"
   license "MIT"
 
   conflicts_with "tobocop2/lilbee/lilbee", because: "both install the lilbee binary"
   conflicts_with "tobocop2/lilbee/lilbee-cuda", because: "both install the lilbee binary"
+  conflicts_with "tobocop2/lilbee/lilbee-rocm", because: "both install the lilbee binary"
   conflicts_with "tobocop2/lilbee/lilbee-compat-cuda", because: "both install the lilbee binary"
 
   on_linux do
     on_intel do
       url "https://github.com/tobocop2/lilbee/releases/download/v#{version}/lilbee-compat-linux-x86_64"
-      sha256 "404e2adb1be62ef6eb0802f5047d0c5ea4466d66115be09bf58586ca12369abe"
+      sha256 "bfb2cb3c92dcbe6b2da39ea54ebb4ed5183f759908feb76c3348d3bb7539620b"
     end
   end
 
