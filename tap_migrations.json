@@ -1,0 +1,7 @@
+{
+  "lilbee-compat-cuda": "tobocop2/tap",
+  "lilbee-compat": "tobocop2/tap",
+  "lilbee-cuda": "tobocop2/tap",
+  "lilbee-rocm": "tobocop2/tap",
+  "lilbee": "tobocop2/tap"
+}
